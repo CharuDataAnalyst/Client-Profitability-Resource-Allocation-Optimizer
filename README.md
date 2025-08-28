@@ -57,3 +57,8 @@ This project provides **data-driven answers** with KPIs, trends, and drillthroug
 - 🤝 High **Client Satisfaction Scores** aligned with stronger profitability  
 
 ---
+
+## 📊 Dashboard Preview  
+
+![Client Profitability Dashboard](https://raw.githubusercontent.com/CharuDataAnalyst/Client-Profitability-Resource-Allocation-Optimizer/main/client%20dashboard.png)
+
